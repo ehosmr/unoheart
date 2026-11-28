@@ -36,6 +36,22 @@ main.noah-bg #stage{position:absolute;inset:0;z-index:-1;background-size:cover;b
 #cover #menu{bottom:14%;}
 #gameInfo{position:absolute;left:48.2%;top:49.6%;width:44.4%;height:23.1%;text-align:left;color:#633a58;font-size:1.55cqw;line-height:1.65;overflow:hidden;}
 #gameInfoText{height:100%;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;padding:0 1cqw 0 .4cqw;touch-action:pan-y;}#gameInfoText::-webkit-scrollbar{display:none}#gameInfoText p{margin:0 0 .8em}#gameInfoText strong{color:#a83e6a;font-size:1.85cqw}#infoScroll{position:absolute;left:90.7%;top:49.7%;height:23.4%;width:2.6%;display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:pointer;}#infoScroll button{padding:0;width:100%;height:9%;font-size:1.3cqw;line-height:1;background:transparent;color:#b95d9f;border:0;opacity:0}#infoTrack{position:relative;width:62%;flex:1;background:#fff7fc;border-radius:1cqw;}#infoThumb{position:absolute;left:0;width:100%;background:linear-gradient(#f7c9ed,#e7a0d6);border:1px solid #c976b6;border-radius:1cqw;min-height:12%;}
+
+/* Scale all in-game controls with the 4:3 canvas, including narrow phones. */
+@media (max-width: 700px) {
+main:not(:has(#cover:not([hidden]))) {padding:1.6cqw;}
+main header {gap:1cqw;flex-wrap:nowrap;}
+main header button {font-size:1.55cqw;padding:.65cqw 1.4cqw;border-radius:1.5cqw;line-height:1.3;white-space:nowrap;}
+main #stats {font-size:1.45cqw;gap:2cqw;padding:.65cqw 0;flex-wrap:nowrap;line-height:1.3;}
+main #sceneTitle {font-size:2.4cqw;line-height:1.3;}
+main.noah-bg #stage #sceneTitle, main #stage:has(#introVideo:not([hidden])) #sceneTitle {top:16%;}
+main #dialog, main:has(#introVideo:not([hidden])) #dialog {padding:1.5cqw;border-radius:2cqw;margin-bottom:5cqw;max-height:52%;}
+main #speaker {font-size:2.3cqw;line-height:1.3;}
+main #line, main:has(#introVideo:not([hidden])) #line {font-size:1.85cqw;line-height:1.55;margin:1cqw 0;}
+main #choices {gap:.8cqw;}
+main #dialog button {font-size:1.7cqw;padding:.65cqw 1.4cqw;border-radius:1cqw;line-height:1.3;}
+main #dialog #next {font-size:1.65cqw;padding:.6cqw 1.2cqw;margin:.7cqw 0 0 auto;border-width:1px;box-shadow:1px 1px 0 #a85c83;}
+}
 </style>
 </head>
 <body>
